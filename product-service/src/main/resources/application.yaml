@@ -1,8 +1,8 @@
 spring:
   application:
-    name: product-service
+    name: auth-service
   datasource:
-    url: jdbc:postgreslq://${DB_HOST:localhost}:${DB_PORT:5432}/${PRODUCT_DB_NAME:productdb}
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${PRODUCT_DB_NAME:productdb}
     username: ${DB_USER}
     password: ${DB_PASSWORD}
   jpa:
